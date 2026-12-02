@@ -1,5 +1,4 @@
 # HPA-Microbiome
-# Gut Microbiome Diversity in Myrmecocystus Ants
 
 ## Overview
 
