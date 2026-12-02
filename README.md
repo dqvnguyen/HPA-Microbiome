@@ -28,6 +28,7 @@ The dataset consists of 321 crop and midgut samples collected from six *Myrmecoc
 
 All raw sequencing data are available in the NCBI Sequence Read Archive (SRA) under the Bioproject PRJNA1449520: Myrmecocystus honeypot ants 16s rRNA. 
 
+ITS raw sequences will be available in the NCBI Sequence Read Archive (SRA) under the Bioproject (will insert # here once uploaded)
 
 ## Repository Organization
 
@@ -47,6 +48,7 @@ The `scripts/` directory contains R scripts used for sequence processing, statis
 | `Bubble_plots_relative_abundance.R` | Generates visualizations of bacterial taxon relative abundance. |
 | `Top3_ASV.R` | Analyzes selected amplicon sequence variants (ASVs). |
 | `Stacked Barplots.R` | Top 10 relative abundance within each organ and caste for each species . |
+
 ### Data
 
 The `data/` directory contains processed microbiome data and metadata used in downstream analyses.
