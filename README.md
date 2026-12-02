@@ -11,7 +11,7 @@ This repository accompanies the manuscript:
 
 **[Myrmecocystus honeypot ants have a species-specific resident gut microbiome]**
 
-Authors: DiemQuynh V. Nguyen1, Charlotte B. Francoeur1, Bianca R. Nogueira1, Indira Sawh1, Michele Lanan2, #Lily Khadempour1 
+Authors: DiemQuynh V. Nguyen, Charlotte B. Francoeur, Bianca R. Nogueira, Indira Sawh, Michele Lanan, #Lily Khadempour 
 Journal: *ASM mSystems*  
 Publication DOI: [will include once available]
 
