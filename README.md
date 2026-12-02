@@ -64,6 +64,11 @@ Microbial diversity and community composition were examined using the following 
 - **Differential abundance:** ANCOM-BC2.
 - **Visualization:** NMDS ordinations, relative abundance plots, and other community composition figures. |
 
+## ASV phylogenetic tree
+
+The ASV_phylogenetic_tree folder contains representative ASV sequences, aligned sequences, IQ-TREE output files, and the midpoint-rooted phylogenetic tree used for UniFrac-based community composition analyses.
+
+The Data directory contains sample metadata, the ASV abundance table, and taxonomic assignments used for downstream microbiome analyses.
 
 ### Results
 
