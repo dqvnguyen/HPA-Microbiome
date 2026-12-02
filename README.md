@@ -36,9 +36,15 @@ ITS raw sequences will be available in the NCBI Sequence Read Archive (SRA) unde
 
 The `scripts/` directory contains R scripts used for sequence processing, statistical analyses, and data visualization.
 
-| Script | Description |
+| dada2 | Description |
 |---|---|
 | `dada2_microbiome.R` | Processes 16S rRNA gene sequences using DADA2. |
+| `metadata.R` | Information about each samples (the caste, organ, species, colony, collection time, and crop color if applicable). |
+| `gg2_2024_09_toGenus_trainset.fa.gz` | Greengenes database used for taxonomic assignments. |
+
+
+| Stats Analysis Scripts | Description |
+|---|---|
 | `Alpha_Diversity.R` | Calculates and compares microbial alpha diversity across groups. |
 | `Beta_Diversity_Across_Scales.R` | Analyzes beta diversity across species, castes, organs, and colonies. |
 | `Stats-wUnifrac.R` | Performs statistical analyses of weighted UniFrac distances. |
