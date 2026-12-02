@@ -40,7 +40,7 @@ The `scripts/` directory contains R scripts used for sequence processing, statis
 |---|---|
 | `dada2_microbiome.R` | Processes 16S rRNA gene sequences using DADA2. |
 | `metadata.R` | Information about each samples (the caste, organ, species, colony, collection time, and crop color if applicable). |
-| `gg2_2024_09_toGenus_trainset.fa.gz` | Greengenes database used for taxonomic assignments. |
+| `gg2_2024_09_toGenus_trainset.fa.gz` | Greengenes database was used for taxonomic assignments. The file was to large to upload, however database is accessible to download https://zenodo.org/records/14169078.  |
 
 
 | Stats Analysis Scripts | Description |
