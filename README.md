@@ -43,16 +43,7 @@ The `scripts/` directory contains R scripts used for sequence processing, statis
 | `gg2_2024_09_toGenus_trainset.fa.gz` | Greengenes database was used for taxonomic assignments. The file was to large to upload, however database is accessible to download https://zenodo.org/records/14169078.  |
 
 
-| Stats Analysis Scripts | ## Statistical Analyses
-
-Microbial diversity and community composition were examined using the following approaches:
-
-- **Alpha diversity:** Shannon diversity index, Kruskal–Wallis tests, Wilcoxon rank-sum tests, and mixed-effects models.
-- **Beta diversity:** Weighted UniFrac and Bray–Curtis dissimilarities.
-- **Community composition:** PERMANOVA and ANOSIM.
-- **Multivariate dispersion:** PERMDISP.
-- **Differential abundance:** ANCOM-BC2.
-- **Visualization:** NMDS ordinations, relative abundance plots, and other community composition figures. |
+| Stats Analysis Scripts | Description |
 |---|---|
 | `Alpha_Diversity.R` | Calculates and compares microbial alpha diversity across groups. |
 | `Beta_Diversity_Across_Scales.R` | Analyzes beta diversity across species, castes, organs, and colonies. |
@@ -63,6 +54,15 @@ Microbial diversity and community composition were examined using the following 
 | `Bubble_plots_relative_abundance.R` | Generates visualizations of bacterial taxon relative abundance. |
 | `Top3_ASV.R` | Analyzes selected amplicon sequence variants (ASVs). |
 | `Stacked Barplots.R` | Top 10 relative abundance within each organ and caste for each species . |
+
+Microbial diversity and community composition were examined using the following approaches:
+
+- **Alpha diversity:** Shannon diversity index, Kruskal–Wallis tests, Wilcoxon rank-sum tests, and mixed-effects models.
+- **Beta diversity:** Weighted UniFrac and Bray–Curtis dissimilarities.
+- **Community composition:** PERMANOVA and ANOSIM.
+- **Multivariate dispersion:** PERMDISP.
+- **Differential abundance:** ANCOM-BC2.
+- **Visualization:** NMDS ordinations, relative abundance plots, and other community composition figures. |
 
 
 ### Results
