@@ -46,7 +46,7 @@ The `scripts/` directory contains R scripts used for sequence processing, statis
 | `ancombc2.R` | Performs differential abundance analyses using ANCOM-BC2. |
 | `Bubble_plots_relative_abundance.R` | Generates visualizations of bacterial taxon relative abundance. |
 | `Top3_ASV.R` | Analyzes selected amplicon sequence variants (ASVs). |
-
+| `Stacked Barplots.R` | Top 10 relative abundance within each organ and caste for each species . |
 ### Data
 
 The `data/` directory contains processed microbiome data and metadata used in downstream analyses.
