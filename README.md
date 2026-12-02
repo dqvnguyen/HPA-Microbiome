@@ -55,9 +55,10 @@ Files include:
 
 - ASV abundance tables
 - Sample metadata
-- Taxonomic assignments
+- Taxonomic assignments (GreenGenes)
 - Phyloseq objects
 - Additional input files required for statistical analyses
+
 
 ### Results
 
