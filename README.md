@@ -70,6 +70,3 @@ The ASV_phylogenetic_tree folder contains representative ASV sequences, aligned 
 
 The Data directory contains sample metadata, the ASV abundance table, and taxonomic assignments used for downstream microbiome analyses.
 
-### Results
-
-The `results/` directory contains selected statistical output tables generated from the analyses.
