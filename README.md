@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains the R scripts and supporting data used to analyze gut bacterial communities in six species of honeypot ants (*Myrmecocystus*). The study investigates variation in gut microbiome diversity and community composition across scales: host species, colonies, castes (repletes and workers), and digestive organs (crop and midgut).
+This repository contains the R scripts and supporting metadata used to analyze gut bacterial communities in six species of honeypot ants (*Myrmecocystus*). The study investigates variation in gut microbiome diversity and community composition across scales: host species, colonies, castes (repletes and workers), and digestive organs (crop and midgut).
 
 The analyses include 16S rRNA gene sequence processing, microbial community diversity analyses, statistical comparisons, and relative abundance visualizations. 
 
